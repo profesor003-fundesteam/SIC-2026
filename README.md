@@ -23,7 +23,7 @@ El material está desarrollado utilizando el siguiente ecosistema tecnológico:
 El proyecto sigue una arquitectura estándar para ciencia de datos:
 
 ```text
-├── data/               # Datasets originales (raw)
+├── py/                 # scripts de python (.py)
 ├── notebooks/          # Material de clases interactivo (.ipynb)
 ├── resources/          # Material extra de clases
 └── README.md           # Documentación principal
